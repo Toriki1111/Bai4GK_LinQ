@@ -1,0 +1,51 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ordesignerObjectsDiagram dslVersion="1.0.0.0" absoluteBounds="0, 0, 11, 8.5" name="QLPNHData">
+  <DataContextMoniker Name="/QLPNHDataDataContext" />
+  <nestedChildShapes>
+    <classShape Id="a32471cc-6bc3-4bfe-80ac-82e14e8e991e" absoluteBounds="6.25, 0.875, 2, 1.5785953776041666">
+      <DataClassMoniker Name="/QLPNHDataDataContext/ChiTietPhieuNhap" />
+      <nestedChildShapes>
+        <elementListCompartment Id="269366bd-a60e-4f23-9fd0-d4e90b088bfb" absoluteBounds="6.265, 1.335, 1.9700000000000002, 1.0185953776041665" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="16681f56-0b6f-4c37-ae94-b80cb07b3c08" absoluteBounds="3.5, 4, 2, 1.3862939453125005">
+      <DataClassMoniker Name="/QLPNHDataDataContext/SanPham" />
+      <nestedChildShapes>
+        <elementListCompartment Id="989f6018-96a2-42ca-ab0b-715f7e238e9a" absoluteBounds="3.515, 4.46, 1.9700000000000002, 0.8262939453125" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="2af5c4d5-924a-4bc0-914b-36a7137c8ddf" absoluteBounds="0.75, 1.125, 2, 1.1939925130208338">
+      <DataClassMoniker Name="/QLPNHDataDataContext/NhaCungCap" />
+      <nestedChildShapes>
+        <elementListCompartment Id="3a0d795a-c67c-42df-8cd8-5cb08d337c49" absoluteBounds="0.765, 1.585, 1.9700000000000002, 0.63399251302083326" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="88d5fc9e-9790-47c5-bc46-044063d9223f" absoluteBounds="3.5, 0.875, 2, 1.5785953776041666">
+      <DataClassMoniker Name="/QLPNHDataDataContext/PhieuNhap" />
+      <nestedChildShapes>
+        <elementListCompartment Id="bbb8c71f-2824-45a8-8149-ce7a3dde3cc6" absoluteBounds="3.515, 1.335, 1.9700000000000002, 1.0185953776041665" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <associationConnector edgePoints="[(5.5 : 4.69314697265625); (7.25 : 4.69314697265625); (7.25 : 2.45359537760417)]" fixedFrom="NotFixed" fixedTo="NotFixed">
+      <AssociationMoniker Name="/QLPNHDataDataContext/SanPham/SanPham_ChiTietPhieuNhap" />
+      <nodes>
+        <classShapeMoniker Id="16681f56-0b6f-4c37-ae94-b80cb07b3c08" />
+        <classShapeMoniker Id="a32471cc-6bc3-4bfe-80ac-82e14e8e991e" />
+      </nodes>
+    </associationConnector>
+    <associationConnector edgePoints="[(5.5 : 1.66429768880208); (6.25 : 1.66429768880208)]" fixedFrom="NotFixed" fixedTo="NotFixed">
+      <AssociationMoniker Name="/QLPNHDataDataContext/PhieuNhap/PhieuNhap_ChiTietPhieuNhap" />
+      <nodes>
+        <classShapeMoniker Id="88d5fc9e-9790-47c5-bc46-044063d9223f" />
+        <classShapeMoniker Id="a32471cc-6bc3-4bfe-80ac-82e14e8e991e" />
+      </nodes>
+    </associationConnector>
+    <associationConnector edgePoints="[(2.75 : 1.72199625651042); (3.5 : 1.72199625651042)]" fixedFrom="NotFixed" fixedTo="NotFixed">
+      <AssociationMoniker Name="/QLPNHDataDataContext/NhaCungCap/NhaCungCap_PhieuNhap" />
+      <nodes>
+        <classShapeMoniker Id="2af5c4d5-924a-4bc0-914b-36a7137c8ddf" />
+        <classShapeMoniker Id="88d5fc9e-9790-47c5-bc46-044063d9223f" />
+      </nodes>
+    </associationConnector>
+  </nestedChildShapes>
+</ordesignerObjectsDiagram>
